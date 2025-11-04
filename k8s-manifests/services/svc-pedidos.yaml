@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+    name: pedidos-ms
+    labels:
+        app: pedidos
+spec:
+    ports:
+    - port: 40001
+      name: pedidos-ms
+    clusterIP: None
+    selector:
+        app: pedidos

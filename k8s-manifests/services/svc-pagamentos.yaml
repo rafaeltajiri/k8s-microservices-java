@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+    name: pagamentos-ms
+    labels:
+        app: pagamentos
+spec:
+    ports:
+    - port: 40000
+      name: pagamentos-ms
+    clusterIP: None
+    selector:
+        app: pagamentos
